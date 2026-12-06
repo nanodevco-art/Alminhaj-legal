@@ -45,6 +45,24 @@ and downloads.
 If a feature or provider's data handling changes, this policy must be reviewed and
 updated before release.
 
+## Sources
+
+The app uses content and services from the following providers. Each one is named only;
+the terms of each are in its own publication.
+
+- Quran text: Tanzil project (tanzil.net).
+- Mushaf pages and fonts: King Fahd Glorious Quran Printing Complex (مجمع الملك فهد لطباعة المصحف الشريف).
+- Hadith content: HadeethEnc (hadeethenc.com) and the hadith-api project (fawazahmed0).
+- Azkar text and audio: the Adhkar-json project (rn0x).
+- Quran study (tafsir): Quranpedia (quranpedia.net).
+- Prayer times and calculation methods: Aladhan (aladhan.com).
+- Recitations and audio: mp3quran.net, Tarteel (tarteel.ai), and the Quran Complex (qurancomplex.gov.sa).
+- Radio stations: Radio Browser (radio-browser.info).
+- Gold and exchange rates for the Zakat calculator: gold-api.com and open.er-api.com (and frankfurter.dev).
+- Adhan recording: Wikimedia Commons.
+- Moon model in the app: NASA Scientific Visualization Studio.
+- Interface fonts: Noto Sans Arabic (Google) and Aref Ruqaa.
+
 ## Contact
 
 Privacy questions:
