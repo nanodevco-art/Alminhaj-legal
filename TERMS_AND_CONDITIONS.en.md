@@ -3,7 +3,7 @@
 **Status:** Draft for review. This text must be checked by a qualified lawyer before it is published. Some of the clauses below may not be enforceable in every country, especially the limitations of liability.
 
 **Last updated:** [date]
-**Contact:** [support email]
+**Contact:** nanodevcoqueries@gmail.com
 
 ## 1. Acceptance
 
@@ -57,4 +57,4 @@ These terms are governed by the law of [country to be decided]. Disputes are han
 
 ## 13. Contact
 
-Questions about these terms: [support email]
+Questions about these terms: nanodevcoqueries@gmail.com
