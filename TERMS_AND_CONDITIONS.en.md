@@ -42,7 +42,7 @@ The app is provided "as is" and "as available". To the extent permitted by law, 
 
 ## 10. Limitation of liability
 
-To the extent permitted by law, the owner is not liable for any indirect, incidental, or consequential loss arising from the use of the app, including loss caused by incorrect prayer times, reminders that did not sound, or Zakat estimates. Nothing in these terms limits liability that cannot be limited by law. These limits apply in every country where the app is available, to the extent permitted by that country's law.
+To the extent permitted by law, the owner is not liable for any indirect, incidental, or consequential loss arising from the use of the app, including loss caused by incorrect prayer times, reminders that did not sound, or Zakat estimates. Nothing in these terms limits liability that cannot be limited by law. These limits apply in every country where the app is available, to the extent permitted by that country's law. Nothing in these terms excludes liability for death or personal injury caused by negligence, for fraud, or for any other liability that cannot be excluded under the mandatory law of the user's country.
 
 ## 11. Updates and availability
 
@@ -52,7 +52,13 @@ The owner may update the app, change these terms, or stop offering certain featu
 
 These terms and their interpretation are governed by the laws of the Kingdom of Saudi Arabia. Disputes are heard by the competent courts of the Kingdom of Saudi Arabia.
 
-## 13. Contact
+## 13. Third-party content and services
+
+- The content and services in the app come from third parties (see the privacy policy). The owner does not control their accuracy, availability, or policies and is not responsible for them. Their own terms apply when you use them.
+- The app does not have user accounts and does not run a server that collects your personal data. Data stays on your device, and anything sent to a third party is limited to what the feature you use needs.
+- Errors in religious content, prayer times, or prices that come from an external source are the responsibility of that source, to the extent the law allows the owner to avoid liability.
+
+## 14. Contact
 
 Questions about these terms: nanodevcoqueries@gmail.com
 

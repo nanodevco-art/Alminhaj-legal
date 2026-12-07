@@ -59,6 +59,14 @@ the terms of each are in its own publication.
 - Moon model in the app: NASA Scientific Visualization Studio.
 - Interface fonts: Noto Sans Arabic (Google) and Aref Ruqaa.
 
+## Your rights over your data
+
+You have the right to know what data is kept about you, to correct it, to delete it, to withdraw your consent, and to object to its use. The app has no user accounts and does not keep your account data on our servers, so most data stays on your device. You can delete it from the app's settings or by clearing the app's data in Android settings. For other requests, contact us at the address below and we will respond within a reasonable time.
+
+## Transfers abroad and third parties
+
+Some features send requests to third-party services that may be located in other countries (for example, prayer-time, gold and exchange-rate, and recitation services). These requests contain only the minimum information the feature needs and are subject to those providers' policies. We do not sell your data or share it for advertising.
+
 ## Contact
 
 Privacy questions:
