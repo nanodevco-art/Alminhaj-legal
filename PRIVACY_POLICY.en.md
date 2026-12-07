@@ -51,7 +51,7 @@ The app uses content and services from the following providers. Each one is name
 the terms of each are in its own publication.
 
 - Quran text: Tanzil project (tanzil.net).
-- Mushaf pages and fonts: King Fahd Glorious Quran Printing Complex (مجمع الملك فهد لطباعة المصحف الشريف).
+- Mushaf pages and fonts: King Fahd Glorious Quran Printing Complex.
 - Hadith content: HadeethEnc (hadeethenc.com) and the hadith-api project (fawazahmed0).
 - Azkar text and audio: the Adhkar-json project (rn0x).
 - Quran study (tafsir): Quranpedia (quranpedia.net).
