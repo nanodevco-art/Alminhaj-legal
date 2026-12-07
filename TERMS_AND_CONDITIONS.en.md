@@ -1,8 +1,5 @@
-# Minhaj Al-Quran Terms and Conditions (Draft)
+# Minhaj Al-Quran Terms and Conditions
 
-**Status:** Draft for review. This text must be checked by a qualified lawyer before it is published. Some of the clauses below may not be enforceable in every country, especially the limitations of liability.
-
-**Last updated:** [date]
 **Contact:** nanodevcoqueries@gmail.com
 
 ## 1. Acceptance
@@ -45,7 +42,7 @@ The app is provided "as is" and "as available". To the extent permitted by law, 
 
 ## 10. Limitation of liability
 
-To the extent permitted by law, the owner is not liable for any indirect, incidental, or consequential loss arising from the use of the app, including loss caused by incorrect prayer times, reminders that did not sound, or Zakat estimates. Nothing in these terms limits liability that cannot be limited by law.
+To the extent permitted by law, the owner is not liable for any indirect, incidental, or consequential loss arising from the use of the app, including loss caused by incorrect prayer times, reminders that did not sound, or Zakat estimates. Nothing in these terms limits liability that cannot be limited by law. These limits apply in every country where the app is available, to the extent permitted by that country's law.
 
 ## 11. Updates and availability
 
@@ -53,8 +50,12 @@ The owner may update the app, change these terms, or stop offering certain featu
 
 ## 12. Governing law
 
-These terms are governed by the law of [country to be decided]. Disputes are handled in the courts of [location to be decided].
+These terms and their interpretation are governed by the laws of the Kingdom of Saudi Arabia. Disputes are heard by the competent courts of the Kingdom of Saudi Arabia.
 
 ## 13. Contact
 
 Questions about these terms: nanodevcoqueries@gmail.com
+
+---
+
+**Last updated:** 7 December 2026

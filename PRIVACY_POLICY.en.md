@@ -1,10 +1,6 @@
-# Minhaj Al-Quran Privacy Policy (Draft)
+# Minhaj Al-Quran Privacy Policy
 
-**Last updated:** 25 November 2026  
-**Contact:**
-
-This draft describes the app behavior found in the current source tree. Confirm the
-provider list and retention details before publishing this policy.
+**Contact:** nanodevcoqueries@gmail.com
 
 ## Information the app uses
 
@@ -68,3 +64,7 @@ the terms of each are in its own publication.
 Privacy questions:
 
 Support email: nanodevcoqueries@gmail.com
+
+---
+
+**Last updated:** 7 December 2026
