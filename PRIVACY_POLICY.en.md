@@ -49,14 +49,17 @@ the terms of each are in its own publication.
 - Quran text: Tanzil project (tanzil.net).
 - Mushaf pages and fonts: King Fahd Glorious Quran Printing Complex.
 - Hadith content: HadeethEnc (hadeethenc.com) and the hadith-api project (fawazahmed0).
-- Azkar text and audio: the Adhkar-json project (rn0x).
+- Azkar text and audio: the Adhkar-json project (rn0x), whose files are loaded through the jsDelivr network (cdn.jsdelivr.net) and GitHub.
+- Nearby mosques: the Esri ArcGIS service, which receives your approximate coordinates for the search.
+- Opening a mosque on the map: the map app installed on your device opens; the app does not send your data to it.
 - Quran study (tafsir): Quranpedia (quranpedia.net).
 - Prayer times and calculation methods: Aladhan (aladhan.com).
 - Recitations and audio: mp3quran.net, Tarteel (tarteel.ai), and the Quran Complex (qurancomplex.gov.sa).
 - Radio stations: Radio Browser (radio-browser.info).
 - Gold and exchange rates for the Zakat calculator: gold-api.com and open.er-api.com (and frankfurter.dev).
 - Adhan recording: Wikimedia Commons.
-- Moon model in the app: NASA Scientific Visualization Studio.
+- Moon model in the app: NASA Scientific Visualization Studio, downloaded once when you request it.
+- Google Play: to open the app's page when an update is available.
 - Interface fonts: Noto Sans Arabic (Google) and Aref Ruqaa.
 
 ## Your rights over your data
