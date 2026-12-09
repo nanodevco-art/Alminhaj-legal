@@ -68,7 +68,7 @@ You have the right to know what data is kept about you, to correct it, to delete
 
 ## Transfers abroad and third parties
 
-Some features send requests to third-party services that may be located in other countries (for example, prayer-time, gold and exchange-rate, and recitation services). These requests contain only the minimum information the feature needs and are subject to those providers' policies. We do not sell your data or share it for advertising.
+Some features send requests to third-party services that may be located in other countries (for example, prayer-time, gold and exchange-rate, and recitation services). These requests contain only the minimum information the feature needs and are subject to those providers' policies. We do not sell your data or share it for advertising. When the app sends a request to one of these services, your device's IP address is visible to that service, as with any internet request. The app does not store or log your IP address and does not link it to your data.
 
 ## Contact
 
