@@ -62,6 +62,10 @@ These terms and their interpretation are governed by the laws of the Kingdom of 
 
 Questions about these terms: nanodevcoqueries@gmail.com
 
+Phone: +20 106 722 5125
+
+Address: Riyadh, Saudi Arabia
+
 ---
 
 **Last updated:** 7 December 2026
