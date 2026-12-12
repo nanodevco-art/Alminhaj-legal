@@ -58,7 +58,7 @@ the terms of each are in its own publication.
 - Radio stations: Radio Browser (radio-browser.info).
 - Gold and exchange rates for the Zakat calculator: gold-api.com and open.er-api.com (and frankfurter.dev).
 - Adhan recording: Wikimedia Commons.
-- Moon model in the app: NASA Scientific Visualization Studio, downloaded once when you request it.
+- Moon model in the app: the 3D model of the Moon from NASA's Scientific Visualization Studio, built from NASA's Lunar Reconnaissance Orbiter data (credit: NASA's Goddard Space Flight Center). It is downloaded once when you request it, from an unchanged copy hosted on GitHub and delivered through the jsDelivr network, or from NASA's server if that copy is unavailable.
 - Google Play: to open the app's page when an update is available.
 - Interface fonts: Noto Sans Arabic (Google) and Aref Ruqaa.
 

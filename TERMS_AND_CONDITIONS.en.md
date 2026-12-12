@@ -36,6 +36,8 @@ The app uses content and services from other providers, listed in the privacy po
 
 The app's own design, code, and original artwork belong to their owner. Third-party content remains the property of its owners and is used under the terms each provider allows.
 
+Credits: the optional 3D Moon model is from NASA's Scientific Visualization Studio, built from NASA's Lunar Reconnaissance Orbiter data. Credit: NASA's Goddard Space Flight Center.
+
 ## 9. No warranty
 
 The app is provided "as is" and "as available". To the extent permitted by law, the owner does not promise that the app will be error-free, uninterrupted, or suitable for a particular purpose.
