@@ -1,81 +1,52 @@
 # Minhaj Al-Quran Privacy Policy
 
-**Contact:** nanodevcoqueries@gmail.com
+**Publisher:** NanoDevCo (Minhaj Al-Quran).
+
+**Privacy contact:** [nanodevcoqueries@gmail.com](mailto:nanodevcoqueries@gmail.com).
+
+[اقرأ سياسة الخصوصية بالعربية](https://nanodevco-art.github.io/Alminhaj-legal/PRIVACY_POLICY.ar.html).
+
+Minhaj Al-Quran does not require or offer an app account and does not display ads. Reading and practice data is stored on your device. The app also uses online services for certain features and Google services for usage and crash diagnostics, as described below.
 
 ## Information the app uses
 
-- **Location:** If you grant location access, the app uses your device location to
-  calculate prayer times, set the Qibla direction, and find nearby mosques. Prayer
-  time and nearby-mosque requests may send coordinates to the selected online
-  service. You can instead set a city manually where that option is available.
-- **App preferences and reading progress:** Settings, bookmarks, reading position,
-  downloads, and other locally saved app data are stored on your device. Home screen
-  widgets read the locally saved information needed to display their content.
-- **Optional online content:** When you request online study, recitation, or content
-  downloads, the app contacts the relevant provider. Requests can include the
-  selected language, surah/ayah or reciter identifier, and the network address
-  required to complete the request. Downloaded files are stored on your device.
-- **Notifications and alarms:** Prayer and reminder schedules are stored and
-  triggered on your device. The app uses notification and alarm permissions to
-  deliver reminders that you enable.
+- **App settings and saved content:** Your settings, reading position, bookmarks, notes, practice history, reminders, and downloaded files are stored locally. Home-screen widgets read the local information needed for what they display. If you import a custom interface font that you select (.ttf or .otf, up to 20 MiB), the app copies and uses it locally; it does not upload the file.
+- **Approximate location:** On Android the app requests approximate location, not precise or background location. If you grant it, the app can use location for prayer times, Qibla, and nearby-mosque searches. Online prayer-time calculations and nearby-mosque searches can send approximate coordinates to Aladhan and Esri ArcGIS, respectively. Nearby results can be cached locally. You can set a city manually where supported. If you choose to open a mosque in a map app, Minhaj passes the selected mosque’s name and coordinates to that app; the map app handles them under its own privacy policy.
+- **Reminders and notifications:** Prayer and reminder schedules are set and stored on your device. Android notification and alarm permissions let the app deliver reminders you enable. The media notification controls audio playback.
+- **Online requests:** When the app fetches a catalog, streams or downloads audio, opens a study resource, refreshes legal pages, or downloads content, it contacts the relevant provider. A request can include the language or identifiers for the content, reciter, surah or ayah you selected. Third-party services, including GitHub Pages, can see your IP address and ordinary request information. These services may process information in other countries and handle requests under their own privacy terms. The app does not keep its own IP-address log.
 
-## Sharing and advertising
+## Microphone and recitation practice
 
-The app does not include advertising in the current configuration. Data is sent to
-the online provider needed for a feature only when that feature makes a network
-request. The current source includes services for prayer calculations, nearby
-mosques, Quran study, hadith content, recitation catalogs/audio, exchange rates,
-and optional downloads. Review the provider list and their privacy policies before
-publishing this draft.
+In versions where recitation checking is available, you choose to start practice and grant microphone permission. Opening the recitation screen does not itself record you. Initial setup can use the internet to download and verify the QuranLab TajweedFormer model used by the quran_tarteel package. After setup, recognition runs on your device and does not upload your voice for recognition. Automated feedback can be incomplete or wrong and does not replace a qualified teacher.
 
-## Storage, retention, and choices
+The app can save per-ayah recordings and shorter clips around marked errors on your device so you can listen back. Saved recitation clips are subject to a 64 MiB total cap; the oldest clips are removed when necessary. Session summaries and practice history are stored locally. A diagnostic log can contain engine events and the app’s marking decisions, but not raw audio. The log is kept in app storage; on Android this can be an app-specific external files folder. Recordings and diagnostic logs are not sent automatically. If you use the system share sheet, the app or person you select receives the file under their own terms; removing your local copy does not delete a copy you shared.
 
-Locally stored preferences and downloaded content remain on the device until you
-remove them through available app controls or clear its storage through Android settings. Online
-providers may retain request data under their own policies. You can deny location
-permission, enter a city manually when supported, and avoid optional online features
-and downloads.
+## Usage analytics and crash reports
 
-## Policy changes
+When Firebase is configured for the app build, Google Analytics for Firebase receives usage events such as app opens, sessions, screen identifiers and the selected app language. It can use an app-instance identifier and derive a coarse geographic area from the connection’s IP address. Firebase Crashlytics receives crash traces, software and device details, installation identifiers and relevant diagnostics. Usage events can appear in crash reports as breadcrumbs.
 
-If a feature or provider's data handling changes, this policy must be reviewed and
-updated before release.
+Our custom analytics events do not send Quran text, positions of individual verses, search queries, prayer coordinates, personal notes or microphone recordings. Advertising-ID collection and ad-personalization signals are disabled in the app’s analytics settings. We use analytics and crash diagnostics to understand feature use and fix faults, not for ads. We do not sell your data.
 
-## Sources
+See [Google’s Firebase privacy and security information](https://firebase.google.com/support/privacy) and [Google Analytics data retention](https://support.google.com/analytics/answer/7667196). Analytics deletes identifiable user-level and event-level records on the schedule set for the property; that setting does not apply to standard aggregate reports. Google says Crashlytics keeps crash stack traces and associated identifiers for 90 days before starting removal from its live and backup systems.
 
-The app uses content and services from the following providers. Each one is named only;
-the terms of each are in its own publication.
+## Storage, backups, and your choices
 
-- Quran text: Tanzil project (tanzil.net).
-- Mushaf pages and fonts: King Fahd Glorious Quran Printing Complex.
-- Hadith content: HadeethEnc (hadeethenc.com) and the hadith-api project (fawazahmed0).
-- Azkar text and audio: the Adhkar-json project (rn0x), whose files are loaded through the jsDelivr network (cdn.jsdelivr.net) and GitHub.
-- Nearby mosques: the Esri ArcGIS service, which receives your approximate coordinates for the search.
-- Opening a mosque on the map: the map app installed on your device opens; the app does not send your data to it.
-- Quran study (tafsir): Quranpedia (quranpedia.net).
-- Prayer times and calculation methods: Aladhan (aladhan.com).
-- Recitations and audio: mp3quran.net, Tarteel (tarteel.ai), and the Quran Complex (qurancomplex.gov.sa).
-- Radio stations: Radio Browser (radio-browser.info).
-- Gold and exchange rates for the Zakat calculator: gold-api.com and open.er-api.com (and frankfurter.dev).
-- Adhan recording: Wikimedia Commons.
-- Moon model in the app: the 3D model of the Moon from NASA's Scientific Visualization Studio, built from NASA's Lunar Reconnaissance Orbiter data (credit: NASA's Goddard Space Flight Center). It is downloaded once when you request it, from an unchanged copy hosted on GitHub and delivered through the jsDelivr network, or from NASA's server if that copy is unavailable.
-- Google Play: to open the app's page when an update is available.
-- Interface fonts: Noto Sans Arabic (Google) and Aref Ruqaa.
+- **Local retention and deletion:** Local information remains until you remove it through available app controls, clear the app’s storage in Android settings, or uninstall the app. The clip limit above can remove older clips sooner. Clearing the app’s data does not erase copies you exported, shared, or backed up, or technical records already received by an online service.
+- **Android backup and device transfer:** If Android backup or device transfer is enabled, Android can back up or transfer the app’s databases and preferences, including reading and settings data. The app’s rules require encryption capabilities for cloud backup. The search index and files such as downloaded content, voice recordings, diagnostic logs and custom fonts are excluded from Android backup. Manage backups and copies through your device or Google account settings.
+- **Permissions and data requests:** You can deny or revoke location, microphone, or notification permission in Android settings. You may contact us for questions about your data, including access, correction or deletion requests where applicable. There is no app account to delete. Retention for feature requests held by external services is governed by the provider’s policy.
 
-## Your rights over your data
+## Content and service providers
 
-You have the right to know what data is kept about you, to correct it, to delete it, to withdraw your consent, and to object to its use. The app has no user accounts and does not keep your account data on our servers, so most data stays on your device. You can delete it from the app's settings or by clearing the app's data in Android settings. For other requests, contact us at the address below and we will respond within a reasonable time.
+- **Prayer, mosques, and maps:** Aladhan; Esri ArcGIS; the map app you choose.
+- **Quran, study, Hadith and Adhkar:** Tanzil; King Fahd Glorious Quran Printing Complex; Quranpedia; HadeethEnc and the hadith-api project; Adhkar-json (via GitHub/jsDelivr); Athkar API and its audio delivery service.
+- **Audio, recitation and radio:** MP3Quran, Tarteel’s audio and timing services, the Quran Complex, EveryAyah, QuranLab’s model distribution, Radio Browser and individual stations, and Wikimedia Commons (adhan).
+- **Other optional downloads and lookups:** The Amiri Quran font from aliftype/amiri on GitHub; NASA Scientific Visualization Studio moon model through GitHub/jsDelivr, with credit to NASA’s Goddard Space Flight Center; Gold API and exchange-rate services including open.er-api.com and Frankfurter; Google Play for app updates.
+- **App services:** GitHub Pages for policy updates, Google Analytics for Firebase and Firebase Crashlytics for usage and reliability.
 
-## Transfers abroad and third parties
+## Updates and contact
 
-Some features send requests to third-party services that may be located in other countries (for example, prayer-time, gold and exchange-rate, and recitation services). These requests contain only the minimum information the feature needs and are subject to those providers' policies. We do not sell your data or share it for advertising. When the app sends a request to one of these services, your device's IP address is visible to that service, as with any internet request. The app does not store or log your IP address and does not link it to your data.
+When we update this policy, we publish the revised version here. The app can fetch newer legal pages from this site and otherwise shows its cached or bundled copy.
 
-## Contact
+For privacy questions, write to [nanodevcoqueries@gmail.com](mailto:nanodevcoqueries@gmail.com).
 
-Privacy questions:
-
-Support email: nanodevcoqueries@gmail.com
-
----
-
-**Last updated:** 7 December 2026
+**Last updated:** 18 December 2026.

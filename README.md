@@ -1,5 +1,8 @@
 # Alminhaj-legal
 
-Privacy policy and legal text for the Minhaj Al-Quran app.
+Public legal pages for the Minhaj Al-Quran app.
 
-- `PRIVACY_POLICY.md`: draft, not yet published. The provider list and contact details still need review.
+- [Privacy policy (English)](https://nanodevco-art.github.io/Alminhaj-legal/PRIVACY_POLICY.en.html)
+- [سياسة الخصوصية (العربية)](https://nanodevco-art.github.io/Alminhaj-legal/PRIVACY_POLICY.ar.html)
+
+The Markdown and HTML copies are kept together. The app uses `version.json` to refresh its cached pages.
